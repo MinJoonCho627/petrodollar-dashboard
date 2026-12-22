@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-19T01:29:32+00:00",
+  "fetched_at_utc": "2026-12-22T03:26:29+00:00",
   "source": "yfinance 1.9.0",
   "period": "6mo",
   "tickers": [
@@ -14,19 +14,7 @@
     "SPY",
     "QQQ"
   ],
-  "rows": 1260,
-  "skipped_invalid_rows": [
-    "BMNR 2026-12-18: unfinished bar (NaN) dropped",
-    "COPX 2026-12-18: unfinished bar (NaN) dropped",
-    "HOOD 2026-12-18: unfinished bar (NaN) dropped",
-    "IONQ 2026-12-18: unfinished bar (NaN) dropped",
-    "PL 2026-12-18: unfinished bar (NaN) dropped",
-    "RXRX 2026-12-18: unfinished bar (NaN) dropped",
-    "TSES 2026-12-18: unfinished bar (NaN) dropped",
-    "TSNF 2026-12-18: unfinished bar (NaN) dropped",
-    "SPY 2026-12-18: unfinished bar (NaN) dropped",
-    "SPY 2026-06-18: OHLC inconsistent o=nan h=nan l=nan c=nan",
-    "QQQ 2026-12-18: unfinished bar (NaN) dropped"
-  ],
-  "last_date": "2026-12-17"
+  "rows": 1280,
+  "skipped_invalid_rows": [],
+  "last_date": "2026-12-21"
 }
