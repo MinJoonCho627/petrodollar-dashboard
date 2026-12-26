@@ -21,4 +21,4 @@ RXRX | 2026-12-24 | 2.94 | -52.96% | 2.8% | 0.19 (6.6%) | -48.7% | 128
 
 벤치마크 QQQ: 2026-12-24 종가 680.84, 기간 수익률 -4.96%
 
-# exit_code=0 prices_last_date=2026-12-24 generated_at_utc=2026-12-25T02:42:17Z
+# exit_code=0 prices_last_date=2026-12-24 generated_at_utc=2026-12-26T02:29:54Z
